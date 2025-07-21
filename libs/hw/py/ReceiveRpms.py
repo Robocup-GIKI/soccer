@@ -2,6 +2,8 @@ import serial
 import time
 import re
 
+import utils.transport
+import utils.session
 # === Configuration ===
 SERIAL_PORT = "/dev/ttyUSB0"   # Adjust as needed
 BAUDRATE = 115200
