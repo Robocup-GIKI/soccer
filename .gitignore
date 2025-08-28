@@ -1,6 +1,5 @@
 **/build/
 */build/*
-.vscode/*
 !.vscode/settings.json
 **/.DS_Store
 *buildall.bat
@@ -8,3 +7,5 @@
 !CMakeLists.txt
 **/*.out
 CMakeFiles/*
+config.bat
+node_modules
